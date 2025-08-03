@@ -1,0 +1,9 @@
+# backend/requirements.txt
+fastapi
+uvicorn
+pydantic
+python-dotenv
+sentence-transformers
+PyMuPDF
+email-validator
+google-generativeai
